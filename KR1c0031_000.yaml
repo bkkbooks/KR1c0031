@@ -1,0 +1,23 @@
+canonical_identifier: bkk:krp/KR1c0031/krp/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書經部三
+  hash: sha256:cb15cdc798f7ad6d97c6a06d82684919eb432f17fa36f28d4b42e53a43363542
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR1c0031_WYG_000-1a, image: WYG0077/WYG0077-0531a.png}
+body:
+  text: 詩疑問附詩辨說詩類提要臣等謹案詩疑問七卷元朱倬撰倬字孟章建章新城人至正二年進士官遂安縣尹寇至吏卒逃散倬獨坐公所以待盡及寇焚廨舍乃赴水死蓋亦忠節之士元史遺漏未載國朝納喇性德作是書序始據新安文獻志汪睿所作哀詞為表章其始末其書略舉詩篇大指發問而各以所注列于下亦有闕而不注者劉錦文序稱其間有問無答者豈真以為疑哉在乎學者深思而自得之耳又稱舊本先後無緒今為之論定使語同而㫖小異者因得以互觀焉是此本乃錦文所重編非倬之舊其有問無答者或亦𫝊寫佚脫而錦文曲為之詞歟未有趙德詩辨說一卷德宋宗室舉進士入元隱居豫章東湖其書與倬書略相類殆後人以倬忠烈德髙隱其人足以相配故合而編之歟倬書七卷附以德書為八卷朱睦㮮授經圖焦竑經籍志乃皆作六卷疑為𫝊寫之訛或倬原書六卷劉錦文重編之時析為七卷亦未可定也乾隆四十一年十月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀欽定四庫全書經部三詩經疑問總目詩類卷一國風上卷二國風下附十五國風次第歌周南召南邶鄘衛唐秦陳鄶與曹豳繼以王鄭及齊魏十五國風今次第周召邶鄘衛王鄭鄶曹同為十五國齊豳秦魏及唐陳季札所觀之舊文卷三小雅卷四大雅卷五周頌卷六魯頌商頌卷七總論附編
+  hash: sha256:be28089c89dccce976e1c2d2479a6e6f0c8ce5dccabccf4f761438ec26d8f845
+  markers:
+  - {type: page-break, offset: 363, content: '', id: KR1c0031_WYG_000-3a, image: WYG0077/WYG0077-0532c.png}
+metadata:
+  title: 詩經疑問
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:05:28.722111'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR1c0031/KR1c0031_000.txt
+hash: sha256:fed2d0ae1f170dc322fa134e0d757bd557fb74c9f76a62061a36d7ef35bc25c3
